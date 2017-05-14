@@ -6,7 +6,7 @@
 ### 区域2
 [Page2](https://github.com/Zatmcg/McgList/wiki/Page2)
 ## 月都
-### 区域1![](http://wx2.sinaimg.cn/thumb300/006DXplYgy1fdottghk1lj301c01c0so.jpg)
+### 区域1![ga](http://wx2.sinaimg.cn/thumb300/006DXplYgy1fdottghk1lj301c01c0so.jpg)
 
 ### 区域2
 ## 外界
