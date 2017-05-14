@@ -10,8 +10,7 @@
 
 
 ### 区域2
-[![ga](http://wx2.sinaimg.cn/thumb300/006DXplYgy1fdottghk1lj301c01c0so.jpg)]
-(https://github.com/Zatmcg/McgList/wiki/Page2)
+[![gagf](http://wx2.sinaimg.cn/thumb300/006DXplYgy1fdottghk1lj301c01c0so.jpg](https://github.com/Zatmcg/McgList/wiki/Page2)
 ## 外界
 ### 区域1
 ### 区域2
